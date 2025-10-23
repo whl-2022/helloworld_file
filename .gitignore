@@ -1,0 +1,9 @@
+# 忽略编译生成的文件夹
+/build/
+/dist/
+# 忽略日志文件
+*.log
+# 忽略 IDE 配置（如 VS Code）
+.vscode/
+# 忽略依赖包（如 Node.js 的 node_modules）
+node_modules/
